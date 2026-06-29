@@ -1,0 +1,17 @@
+{
+  "OrderID": 1001,
+  "Address": "Av. Siempre Viva 742, Springfield",
+  "Status": "En tránsito",
+  "Articles": [
+    {
+      "Name": "Laptop",
+      "Quantity": 2,
+      "Dangerous": false
+    },
+    {
+      "Name": "Batería de Litio",
+      "Quantity": 1,
+      "Dangerous": true
+    }
+  ]
+}
